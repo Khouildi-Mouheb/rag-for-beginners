@@ -23,11 +23,11 @@ def chunk(text , size = 60 , overlap = 15):
     return chunks
 
 def build_db(docs):
-    client=chromadb.Client()
+    client=chromadb.PersistentClient(path='chroma_db')
     db=client.get_or_create_collection('docs')
     for name,text in docs:
         for i , piece in enumerate(chunk(text)):
-            db.add(ids=[f"{name}-{i}"],documents=[piece])
+            db.upsert(ids=[f"{name}-{i}"],documents=[piece])
     return db
 
 
