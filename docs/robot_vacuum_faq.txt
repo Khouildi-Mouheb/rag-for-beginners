@@ -1,0 +1,16 @@
+Robot Vacuum - FAQ
+
+How long does the battery last?
+The battery lasts up to 150 minutes on normal mode, and 90 minutes on turbo mode.
+
+How long does it take to charge?
+A full charge takes about 3 hours. The robot goes back to its dock by itself when the battery is low.
+
+How do I clean the brush?
+Remove the main brush every two weeks and cut away any hair with scissors. Empty the dust bin after every cleaning.
+
+Can it clean carpets?
+Yes. On carpets, the robot switches to turbo mode by itself.
+
+What is the warranty?
+The robot has a 2-year warranty. The battery has its own 1-year warranty.
