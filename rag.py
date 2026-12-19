@@ -51,13 +51,3 @@ def answer(question , context):
 
 
 
-if __name__=='__main__':
-    docs=load_docs('docs')
-    db=build_db(docs=docs)
-    print(f"Ready ! {len(docs)} docs , {db.count()} chunks")
-    while True :
-        question = input("\nYou:")
-        if question.lower()=="exit":
-            break
-        context=retrieve(db , question)
-        print(f'AI : {answer(question=question,context=context)} ')
