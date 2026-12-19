@@ -2,7 +2,7 @@
 
 Chat with your own documents in the terminal. Under 50 lines of Python, one free API key.
 
-This is the code from the [MouhebDev](https://www.youtube.com/@mouhebDev) video **"Build a RAG System with an LLM"**.
+This is the code from the [MouhebDev](https://www.youtube.com/@mouhebDev) video **"Build a FREE RAG System for Beginners"**.
 
 ```
 Ready ! 2 docs , 6 chunks
